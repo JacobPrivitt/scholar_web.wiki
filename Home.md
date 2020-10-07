@@ -22,12 +22,13 @@ The software is open source so feel free to fork.
  October, 7th 2020 <BR>
  --Second Patch<BR>
  --- Added 2 schools <BR>
- --- Removed CC's from Upper level classes<BR>
+ --- Removed CC's from Upper-level classes<BR>
  --- Fixed bugs<BR>
  --- Added comments<BR>
 <BR>
+Words from the Author: <BR>
 Feel free to mess around with it, add to the universal branch, or start your own private branch. <BR>
-If you do make a private version (say for your universities scholarships) please just also add them to the universal branch as well. <BR>
+If you do make a private version (say, for example, your universities scholarships) please just also add them to the universal branch as well. <BR>
 <BR>
 Thank you so much for reading and even more for contributing.
 <BR>
