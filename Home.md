@@ -26,6 +26,7 @@ The software is open source so feel free to fork.
  --- Fixed bugs<BR>
  --- Added comments<BR>
  --- Military Update <BR>
+ --- Grammar <BR>
 <BR> Current as of Ver. 1.22 <BR>
 <BR>
 ## Words from the Author: <BR>
