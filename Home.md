@@ -25,9 +25,9 @@ The software is open source so feel free to fork.
  --- Removed CC's from Upper-level classes<BR>
  --- Fixed bugs<BR>
  --- Added comments<BR>
- --- Military Update <BR>
+ --- Military Update I,II <BR>
  --- Grammar <BR>
-<BR> Current as of Ver. 1.22 <BR>
+<BR> Current as of Ver. 1.23 <BR>
 <BR>
 ## Words from the Author: <BR>
 Feel free to mess around with it, add to the universal branch, or start your own private branch. <BR>
